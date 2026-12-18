@@ -11,6 +11,7 @@ memcached_user: "{{ _memcached_user[ansible_facts['os_family']] | default(_memca
 _memcached_configfile:
   default: /etc/sysconfig/memcached
   Alpine: /etc/conf.d/memcached
+  Archlinux: /etc/conf.d/memcached
   Debian: /etc/memcached.conf
   RedHat: /etc/sysconfig/memcached
 
