@@ -40,6 +40,8 @@ molecule:
         tag: "24.04"
       - image: "ubuntu"
         tag: "22.04"
+      - image: "archlinux"
+        tag: "latest"
 
 galaxy:
   image: python:3.13

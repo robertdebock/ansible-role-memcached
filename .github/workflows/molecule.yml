@@ -52,6 +52,8 @@ jobs:
             tag: "24.04"
           - image: "ubuntu"
             tag: "22.04"
+          - image: "archlinux"
+            tag: "latest"
     steps:
       - name: checkout
         uses: actions/checkout@v5
