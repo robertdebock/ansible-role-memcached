@@ -12,7 +12,8 @@
     - name: DEBUG status
       ansible.builtin.shell: systemctl status memcached --no-pager -l 2>&1 | tail
         -30; echo ---; journalctl -u memcached --no-pager -n 60 2>&1; echo ---; cat
-        /etc/conf.d/memcached 2>&1 | tail -30
+        /etc/conf.d/memcached; ls -la /var/lib/memcached /run/memcached 2>&1 | tail
+        -30
       register: dbg
       changed_when: false
       failed_when: false
